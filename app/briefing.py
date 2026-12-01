@@ -9,7 +9,7 @@ from typing import Any
 
 from app import db
 
-AS_OF = date(2026, 11, 1)
+AS_OF = date(2026, 12, 1)
 
 BUCKET_META = {
     "in_force": {"label": "In force", "css": "status-in-force"},
@@ -52,7 +52,8 @@ CURATED: list[dict[str, Any]] = [
         "bucket": "in_force",
         "blurb": (
             "Don't pretend the bot is a person, and don't oversell what the AI can do. "
-            "That is already an FTC issue."
+            "Don't trap customers in a bot-only queue either: the FTC's Nov 2026 SHEIN "
+            "case called chat-only support with no reachable phone line unfair."
         ),
         "obligation_match": "FTC Act",
         "sort": 20,
@@ -179,9 +180,14 @@ CURATED: list[dict[str, Any]] = [
         "id": "fed-tcpa-revocation",
         "jurisdiction_code": "US-FED",
         "jurisdiction_label": "Federal",
-        "topic": "",
-        "bucket": "coming_soon",
-        "blurb": "",
+        "topic": "Opt-outs on calls and texts",
+        "bucket": "in_force",
+        "blurb": (
+            "New FCC opt-out rules are live (Nov 25, 2026). A STOP on one kind of "
+            "informational message can be limited to that kind; a telemarketing opt-out "
+            "still stops all telemarketing. You may name one opt-out method if you say it "
+            "clearly on every call or text. Honor opt-outs within 10 business days."
+        ),
         "obligation_match": "TCPA consent revocation",
         "sort": 85,
     },

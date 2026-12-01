@@ -1,7 +1,7 @@
 {
   "title": "What to know right now",
   "subtitle": "",
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "disclaimer": "Not legal advice.",
   "in_force": [
     {
@@ -26,7 +26,7 @@
       "bucket": "in_force",
       "bucket_label": "In force",
       "bucket_css": "status-in-force",
-      "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. That is already an FTC issue.",
+      "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. Don't trap customers in a bot-only queue either: the FTC's Nov 2026 SHEIN case called chat-only support with no reachable phone line unfair.",
       "effective_date": null,
       "date_display": "pending",
       "obligation_status": "in_force",
@@ -115,23 +115,23 @@
       "date_display": "Oct 1, 2026",
       "obligation_status": "in_force",
       "sort": 75
-    }
-  ],
-  "coming_soon": [
+    },
     {
       "id": "fed-tcpa-revocation",
       "jurisdiction_code": "US-FED",
       "jurisdiction_label": "Federal",
-      "topic": "",
-      "bucket": "coming_soon",
-      "bucket_label": "Coming soon",
-      "bucket_css": "status-pending",
-      "blurb": "",
+      "topic": "Opt-outs on calls and texts",
+      "bucket": "in_force",
+      "bucket_label": "In force",
+      "bucket_css": "status-in-force",
+      "blurb": "New FCC opt-out rules are live (Nov 25, 2026). A STOP on one kind of informational message can be limited to that kind; a telemarketing opt-out still stops all telemarketing. You may name one opt-out method if you say it clearly on every call or text. Honor opt-outs within 10 business days.",
       "effective_date": "2026-11-25",
       "date_display": "Nov 25, 2026",
-      "obligation_status": "enacted_pending",
+      "obligation_status": "in_force",
       "sort": 85
-    },
+    }
+  ],
+  "coming_soon": [
     {
       "id": "ct-wave2",
       "jurisdiction_code": "CT",
@@ -219,20 +219,6 @@
   ],
   "pending": [],
   "upcoming": [
-    {
-      "id": "fed-tcpa-revocation",
-      "jurisdiction_code": "US-FED",
-      "jurisdiction_label": "Federal",
-      "topic": "",
-      "bucket": "coming_soon",
-      "bucket_label": "Coming soon",
-      "bucket_css": "status-pending",
-      "blurb": "",
-      "effective_date": "2026-11-25",
-      "date_display": "Nov 25, 2026",
-      "obligation_status": "enacted_pending",
-      "sort": 85
-    },
     {
       "id": "ct-wave2",
       "jurisdiction_code": "CT",
@@ -341,7 +327,7 @@
       "bucket": "in_force",
       "bucket_label": "In force",
       "bucket_css": "status-in-force",
-      "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. That is already an FTC issue.",
+      "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. Don't trap customers in a bot-only queue either: the FTC's Nov 2026 SHEIN case called chat-only support with no reachable phone line unfair.",
       "effective_date": null,
       "date_display": "pending",
       "obligation_status": "in_force",
@@ -435,14 +421,14 @@
       "id": "fed-tcpa-revocation",
       "jurisdiction_code": "US-FED",
       "jurisdiction_label": "Federal",
-      "topic": "",
-      "bucket": "coming_soon",
-      "bucket_label": "Coming soon",
-      "bucket_css": "status-pending",
-      "blurb": "",
+      "topic": "Opt-outs on calls and texts",
+      "bucket": "in_force",
+      "bucket_label": "In force",
+      "bucket_css": "status-in-force",
+      "blurb": "New FCC opt-out rules are live (Nov 25, 2026). A STOP on one kind of informational message can be limited to that kind; a telemarketing opt-out still stops all telemarketing. You may name one opt-out method if you say it clearly on every call or text. Honor opt-outs within 10 business days.",
       "effective_date": "2026-11-25",
       "date_display": "Nov 25, 2026",
-      "obligation_status": "enacted_pending",
+      "obligation_status": "in_force",
       "sort": 85
     },
     {

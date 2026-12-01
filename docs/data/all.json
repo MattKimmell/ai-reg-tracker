@@ -1,13 +1,13 @@
 {
-  "exported_at": "2026-11-01T14:51:16Z",
-  "last_global_refresh": "2026-11-01",
+  "exported_at": "2026-12-01T14:24:55Z",
+  "last_global_refresh": "2026-12-01",
   "jurisdiction_count": 52,
   "stats": {
     "in_force": 4,
     "enacted_pending": 2,
     "proposed_hot": 0,
-    "watch": 3,
-    "quiet": 43,
+    "watch": 7,
+    "quiet": 39,
     "voice_high": 8,
     "voice_jurisdictions": 8,
     "total": 52
@@ -51,27 +51,27 @@
     },
     {
       "month": "2026-09",
-      "count": 4
+      "count": 5
     },
     {
       "month": "2026-10",
-      "count": 11
+      "count": 12
     },
     {
       "month": "2026-11",
-      "count": 1
+      "count": 11
     },
     {
       "month": "2026-12",
-      "count": 0
+      "count": 2
     },
     {
       "month": "2027-01",
-      "count": 8
+      "count": 14
     },
     {
       "month": "2027-02",
-      "count": 0
+      "count": 1
     },
     {
       "month": "2027-03",
@@ -109,7 +109,7 @@
   "briefing": {
     "title": "What to know right now",
     "subtitle": "",
-    "as_of": "2026-11-01",
+    "as_of": "2026-12-01",
     "disclaimer": "Not legal advice.",
     "in_force": [
       {
@@ -134,7 +134,7 @@
         "bucket": "in_force",
         "bucket_label": "In force",
         "bucket_css": "status-in-force",
-        "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. That is already an FTC issue.",
+        "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. Don't trap customers in a bot-only queue either: the FTC's Nov 2026 SHEIN case called chat-only support with no reachable phone line unfair.",
         "effective_date": null,
         "date_display": "pending",
         "obligation_status": "in_force",
@@ -223,23 +223,23 @@
         "date_display": "Oct 1, 2026",
         "obligation_status": "in_force",
         "sort": 75
-      }
-    ],
-    "coming_soon": [
+      },
       {
         "id": "fed-tcpa-revocation",
         "jurisdiction_code": "US-FED",
         "jurisdiction_label": "Federal",
-        "topic": "",
-        "bucket": "coming_soon",
-        "bucket_label": "Coming soon",
-        "bucket_css": "status-pending",
-        "blurb": "",
+        "topic": "Opt-outs on calls and texts",
+        "bucket": "in_force",
+        "bucket_label": "In force",
+        "bucket_css": "status-in-force",
+        "blurb": "New FCC opt-out rules are live (Nov 25, 2026). A STOP on one kind of informational message can be limited to that kind; a telemarketing opt-out still stops all telemarketing. You may name one opt-out method if you say it clearly on every call or text. Honor opt-outs within 10 business days.",
         "effective_date": "2026-11-25",
         "date_display": "Nov 25, 2026",
-        "obligation_status": "enacted_pending",
+        "obligation_status": "in_force",
         "sort": 85
-      },
+      }
+    ],
+    "coming_soon": [
       {
         "id": "ct-wave2",
         "jurisdiction_code": "CT",
@@ -327,20 +327,6 @@
     ],
     "pending": [],
     "upcoming": [
-      {
-        "id": "fed-tcpa-revocation",
-        "jurisdiction_code": "US-FED",
-        "jurisdiction_label": "Federal",
-        "topic": "",
-        "bucket": "coming_soon",
-        "bucket_label": "Coming soon",
-        "bucket_css": "status-pending",
-        "blurb": "",
-        "effective_date": "2026-11-25",
-        "date_display": "Nov 25, 2026",
-        "obligation_status": "enacted_pending",
-        "sort": 85
-      },
       {
         "id": "ct-wave2",
         "jurisdiction_code": "CT",
@@ -449,7 +435,7 @@
         "bucket": "in_force",
         "bucket_label": "In force",
         "bucket_css": "status-in-force",
-        "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. That is already an FTC issue.",
+        "blurb": "Don't pretend the bot is a person, and don't oversell what the AI can do. Don't trap customers in a bot-only queue either: the FTC's Nov 2026 SHEIN case called chat-only support with no reachable phone line unfair.",
         "effective_date": null,
         "date_display": "pending",
         "obligation_status": "in_force",
@@ -543,14 +529,14 @@
         "id": "fed-tcpa-revocation",
         "jurisdiction_code": "US-FED",
         "jurisdiction_label": "Federal",
-        "topic": "",
-        "bucket": "coming_soon",
-        "bucket_label": "Coming soon",
-        "bucket_css": "status-pending",
-        "blurb": "",
+        "topic": "Opt-outs on calls and texts",
+        "bucket": "in_force",
+        "bucket_label": "In force",
+        "bucket_css": "status-in-force",
+        "blurb": "New FCC opt-out rules are live (Nov 25, 2026). A STOP on one kind of informational message can be limited to that kind; a telemarketing opt-out still stops all telemarketing. You may name one opt-out method if you say it clearly on every call or text. Honor opt-outs within 10 business days.",
         "effective_date": "2026-11-25",
         "date_display": "Nov 25, 2026",
-        "obligation_status": "enacted_pending",
+        "obligation_status": "in_force",
         "sort": 85
       },
       {
@@ -647,8 +633,8 @@
       "kind": "federal",
       "status_color": "watch",
       "status_label": "watch",
-      "summary": "No comprehensive federal AI statute or preemption law (Great American AI Act remains an unnumbered discussion draft). Sector rules (TCPA synthetic voice, FTC §5) remain the primary constraints for voice/conversation AI operators. FCC TCPA consent-revocation modernization published Oct 26, 2026, effective Nov 25, 2026. FCC 24-84 AI-call disclosure NPRM still not adopted. FTC sent CIDs to OpenAI and Anthropic (Oct 14, 2026) in an AI consumer-protection probe. EO 14365 advances a preemption narrative but does not repeal state AI laws.",
-      "last_reviewed": "2026-11-01",
+      "summary": "No comprehensive federal AI statute or preemption law. Sector rules (TCPA synthetic voice, FTC §5) remain the primary constraints for voice/conversation AI operators. FCC TCPA consent-revocation modernization (FCC 26-67, 91 FR 67214) took effect Nov 25, 2026. FCC 24-84 AI-call disclosure NPRM still not adopted (not on the Nov 19, 2026 open-meeting agenda). FTC's Nov 24, 2026 SHEIN settlement included an 'unfair customer service' count over chat/email-only support with no reachable phone line — a signal for bot-first support designs. EO 14365 advances a preemption narrative but does not repeal state AI laws; as of Dec 1 no preemption text has been released in the lame-duck FY2027 NDAA, and Democrats won both chambers in the Nov 3, 2026 midterms (new Congress Jan 3, 2027), making broad preemption less likely.",
+      "last_reviewed": "2026-12-01",
       "notes": "Monitor FCC TCPA voice-AI consent, FTC deceptive-claims enforcement, and any congressional preemption vehicle. State disclosure/ADMT laws remain operative unless Congress acts."
     },
     {
@@ -659,7 +645,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Alabama: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -670,7 +656,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Alaska: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -681,7 +667,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Arizona: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -692,7 +678,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Arkansas: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -703,7 +689,7 @@
       "status_color": "enacted_pending",
       "status_label": "enacted_pending",
       "summary": "Dense AI stack: Bot Act disclosure and FEHA ADS employment rules in force; AB 1609 (Right to Human Customer Service / CS chatbots) chaptered 2026-09-28 (Ch. 733) — effective Jan 1, 2027 for large private businesses (>$500M revenue); CCPA ADMT regs with compliance runway into 2027; SB 1000 (AI Transparency Act amendments) chaptered 2026-09-30 as urgency (provenance/genAI content — lower direct CS relevance).",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "AB 1609 was on the Governor's desk as of 2026-09-22; do not assume chaptered until confirmed. CCPA ADMT significant-decision duties generally phase by 2027."
     },
     {
@@ -713,8 +699,8 @@
       "kind": "state",
       "status_color": "enacted_pending",
       "status_label": "enacted_pending",
-      "summary": "SB 26-189 ADMT framework and HB 26-1263 Chatbot Safety Act duties effective Jan 1, 2027 (consequential decisions include residential lease/purchase — high for property-management vertical). AG released interim draft rules Oct 6, a regulatory analysis Oct 21, and held the formal hearing Oct 26, 2026 (comment period closed); draft keeps a Jan 1, 2027 effective date with an enforcement-discretion statement. Final rules pending. HB 26-1263 excludes commerce/customer-service bots; CS bots may fall outside covered ADMT when they do not materially influence lease decisions.",
-      "last_reviewed": "2026-11-01",
+      "summary": "SB 26-189 ADMT framework and HB 26-1263 Chatbot Safety Act duties effective Jan 1, 2027 (consequential decisions include residential lease/purchase — high for property-management vertical). The Department of Law ADOPTED final rules (4 CCR 904-6, ADMT & Conversational AI Service Rules) on Nov 19, 2026 and requested the required AG formal opinion Nov 20; rules become final 20 days after publication by the Secretary of State (SOS tracking no. 2026-00360, filing pending as of late Nov). Final rules keep the Oct 6 relief on adverse-outcome notices (no 'principal reasons' requirement), but broaden the presumption of 'material influence' (adds outputs used to decide with no human involvement) and tighten rebuttal options. HB 26-1263 excludes commerce/customer-service bots; CS bots may fall outside covered ADMT when they do not materially influence lease decisions.",
+      "last_reviewed": "2026-12-01",
       "notes": "SB 24-205 AI Act was repealed/replaced by SB 26-189 ADMT structure. Confirm AUP/exclusion language with counsel for CS bots that do not score/rank tenants."
     },
     {
@@ -725,7 +711,7 @@
       "status_color": "in_force",
       "status_label": "in_force",
       "summary": "Public Act 26-15 (CART Act / Online Safety) — first-wave provisions in force as of Oct 1, 2026 (AEDT framework scaffolding, AI not a defense to employment discrimination, WARN/AI-layoff disclosure themes). Core AEDT interaction and pre-decision disclosures apply to deployments on/after Oct 1, 2027. High watch for voice/conversation AI operators serving CT employers and CS channels.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "Split effective dates (verified against PA 26-15 text): Oct 1 2026 first-wave framework / anti-discrimination; Jan 1 2027 AI companion safeguards; Oct 1 2027 AEDT interaction & pre-decision disclosures for tools deployed on/after that date. Confirm companion/CS-bot scope against PA text."
     },
     {
@@ -736,7 +722,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Delaware: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -747,7 +733,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "District of Columbia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -758,7 +744,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Florida: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -769,7 +755,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Georgia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -780,7 +766,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Hawaii: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -791,7 +777,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Idaho: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -802,7 +788,7 @@
       "status_color": "watch",
       "status_label": "watch",
       "summary": "Employment-focused AI rules (video interview notice; broader AI employment notice/anti-bias themes). Medium relevance — voice/conversation CS operators are not primarily a hiring-tool vendor, but customers may ask.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "Track IDHR guidance; detailed proposed notice regs were in flux mid-2026."
     },
     {
@@ -813,7 +799,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Indiana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -824,7 +810,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Iowa: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -835,7 +821,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Kansas: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -846,7 +832,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Kentucky: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -857,7 +843,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Louisiana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -868,7 +854,7 @@
       "status_color": "in_force",
       "status_label": "in_force",
       "summary": "Enacted chatbot disclosure law (PL 2025, c. 294): clear and conspicuous notice required when AI chatbots engage consumers in trade/commerce in a way that may mislead them into believing they are talking to a human. High relevance for customer-service bots and phone AI.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "Codified at 10 M.R.S. §1500-DD (realloc. from §1500-Y). UTPA enforcement."
     },
     {
@@ -879,7 +865,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Maryland: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -890,7 +876,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Massachusetts: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -901,7 +887,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Michigan: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -912,7 +898,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Minnesota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -923,7 +909,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Mississippi: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -934,7 +920,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Missouri: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -945,7 +931,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Montana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -956,7 +942,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Nebraska: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -967,7 +953,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Nevada: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -978,7 +964,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "New Hampshire: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -989,7 +975,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "New Jersey: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1000,7 +986,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "New Mexico: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1010,8 +996,8 @@
       "kind": "state",
       "status_color": "watch",
       "status_label": "watch",
-      "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. New: S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans unsafe chatbot features for minors (pretending to be human, emotional dependency, self-harm, sexual content) unless the operator confirms the user is not a minor; age verification required; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Aimed at companion-style chatbots; low–medium for business customer-service bots, but confirm scope if bots could reach minors.",
-      "last_reviewed": "2026-11-01",
+      "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
+      "last_reviewed": "2026-12-01",
       "notes": "NYC LL144 is local (NYC); tracked under NY state card for discoverability."
     },
     {
@@ -1022,7 +1008,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "North Carolina: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1033,7 +1019,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "North Dakota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1044,7 +1030,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Ohio: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1055,7 +1041,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Oklahoma: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1063,10 +1049,10 @@
       "code": "OR",
       "name": "Oregon",
       "kind": "state",
-      "status_color": "quiet",
-      "status_label": "quiet",
-      "summary": "Oregon: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "status_color": "watch",
+      "status_label": "watch",
+      "summary": "SB 1546 (Ch. 85, 2026) AI companion law takes effect Jan 1, 2027 (no emergency clause; Oregon default effective date): clear AI notice where a reasonable person would think they're talking to a human, suicide/self-harm protocols, minor protections, annual public report; private right of action ($1,000 statutory damages). Expressly excludes software operating solely for customer service/support, business operations or productivity — typical CS/leasing voice and chat bots likely out of scope. Nov 17, 2026: AG Rayfield sued OpenAI ($2.035B) under the Unlawful Trade Practices Act over ChatGPT child safety; Nov 23 AG sued SpaceX/xAI over Grok imagery.",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1074,10 +1060,10 @@
       "code": "PA",
       "name": "Pennsylvania",
       "kind": "state",
-      "status_color": "quiet",
-      "status_label": "quiet",
-      "summary": "Pennsylvania: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "status_color": "watch",
+      "status_label": "watch",
+      "summary": "SB 806 (Act 99 of 2026), the AI Deceptive Advertising Act, signed Oct 22, 2026; effective Dec 21, 2026. Ads using AI-generated or significantly modified images, video or AUDIO in a way that creates a false consumer perception about the goods/services must carry a clear disclosure ('contains content that was modified or generated using artificial intelligence'); text-only content exempt; AG/DA enforcement only. Low–medium relevance: AI voice in outbound marketing/ads, not CS conversations. Watch: HB 2006 (chatbot safety, periodic AI disclosure for all users) passed House 133–70 Sept 28, 2026 and SB 1090 passed the Senate; both pending in the other chamber.",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1085,10 +1071,10 @@
       "code": "RI",
       "name": "Rhode Island",
       "kind": "state",
-      "status_color": "quiet",
-      "status_label": "quiet",
-      "summary": "Rhode Island: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "status_color": "watch",
+      "status_label": "watch",
+      "summary": "S 2195 Sub A (P.L. 2026 ch. 376; R.I. Gen. Laws ch. 6-64) AI companion law effective Jan 1, 2027: notification at start and every 3 hours that the user is not talking to a human (verbal or written), suicide/self-harm/harm-to-others protocols with crisis referrals, AG annual reports from July 1, 2027; AG enforcement up to $15,000/day. Excludes systems used solely for customer service or info about the business's products/services/accounts — typical CS bots out of scope.",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1099,7 +1085,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "South Carolina: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1110,7 +1096,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "South Dakota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1121,7 +1107,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Tennessee: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1132,7 +1118,7 @@
       "status_color": "in_force",
       "status_label": "in_force",
       "summary": "TRAIGA (HB 149) — Texas Responsible AI Governance Act — effective 2026-01-01. Broad governance and prohibited-use framework with AG enforcement; medium-high relevance for voice/conversation AI operators deploying in Texas. Oct 23, 2026: AG sued OpenAI under the DTPA (not TRAIGA) over chatbot safety/marketing claims — AI claims are being enforced through general consumer-protection law.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "Exclusive AG enforcement; cure period; sandbox and AI Council created."
     },
     {
@@ -1143,7 +1129,7 @@
       "status_color": "in_force",
       "status_label": "in_force",
       "summary": "Utah AI Policy Act framework: generative AI disclosure on clear consumer request; heightened/proactive disclosure for regulated occupations in high-risk interactions. Medium relevance for customer-service bots and phone AI.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "Subsequent amendments (e.g. SB 226 / SB 332 era) refine disclosure and chatbot rules — confirm current code when advising."
     },
     {
@@ -1154,7 +1140,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Vermont: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1165,7 +1151,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Virginia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1173,10 +1159,10 @@
       "code": "WA",
       "name": "Washington",
       "kind": "state",
-      "status_color": "quiet",
-      "status_label": "quiet",
-      "summary": "Washington: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "status_color": "watch",
+      "status_label": "watch",
+      "summary": "HB 2225 (Ch. 168, Laws of 2026; RCW 19.440) AI companion chatbot law effective Jan 1, 2027: AI disclosure at start and every 3 hours (hourly for minors), must not claim to be human even when asked, self-harm protocols, minor protections; enforced via the Consumer Protection Act. Excludes bots used only for customer service/business operations that do not sustain a relationship across interactions or elicit emotional responses — typical CS bots likely out of scope. HB 1170 AI content provenance law follows Feb 1, 2027.",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1187,7 +1173,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "West Virginia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1198,7 +1184,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Wisconsin: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     },
     {
@@ -1209,7 +1195,7 @@
       "status_color": "quiet",
       "status_label": "quiet",
       "summary": "Wyoming: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-12-01",
       "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
     }
   ],
@@ -1222,8 +1208,8 @@
         "kind": "federal",
         "status_color": "watch",
         "status_label": "watch",
-        "summary": "No comprehensive federal AI statute or preemption law (Great American AI Act remains an unnumbered discussion draft). Sector rules (TCPA synthetic voice, FTC §5) remain the primary constraints for voice/conversation AI operators. FCC TCPA consent-revocation modernization published Oct 26, 2026, effective Nov 25, 2026. FCC 24-84 AI-call disclosure NPRM still not adopted. FTC sent CIDs to OpenAI and Anthropic (Oct 14, 2026) in an AI consumer-protection probe. EO 14365 advances a preemption narrative but does not repeal state AI laws.",
-        "last_reviewed": "2026-11-01",
+        "summary": "No comprehensive federal AI statute or preemption law. Sector rules (TCPA synthetic voice, FTC §5) remain the primary constraints for voice/conversation AI operators. FCC TCPA consent-revocation modernization (FCC 26-67, 91 FR 67214) took effect Nov 25, 2026. FCC 24-84 AI-call disclosure NPRM still not adopted (not on the Nov 19, 2026 open-meeting agenda). FTC's Nov 24, 2026 SHEIN settlement included an 'unfair customer service' count over chat/email-only support with no reachable phone line — a signal for bot-first support designs. EO 14365 advances a preemption narrative but does not repeal state AI laws; as of Dec 1 no preemption text has been released in the lame-duck FY2027 NDAA, and Democrats won both chambers in the Nov 3, 2026 midterms (new Congress Jan 3, 2027), making broad preemption less likely.",
+        "last_reviewed": "2026-12-01",
         "notes": "Monitor FCC TCPA voice-AI consent, FTC deceptive-claims enforcement, and any congressional preemption vehicle. State disclosure/ADMT laws remain operative unless Congress acts."
       },
       "obligations": [
@@ -1321,7 +1307,7 @@
           "id": 17,
           "jurisdiction_id": 1,
           "title": "TCPA consent revocation — category-specific opt-outs & exclusive opt-out method (FCC R&O, CG 02-278)",
-          "status": "enacted_pending",
+          "status": "in_force",
           "effective_date": "2026-11-25",
           "themes": [
             "phone",
@@ -1330,7 +1316,7 @@
           ],
           "voice_cs_relevance": "high",
           "voice_cs_why": "Outbound AI voice/SMS (payment reminders, delinquency, appointment calls) must honor opt-outs; informational opt-outs can now be scoped to one message category, telemarketing opt-outs still revoke all telemarketing, and callers may designate one clearly disclosed exclusive opt-out method. Replaces the 2024 'revoke all' rule.",
-          "summary": "FCC Report & Order FCC 26-67 (adopted Sept 30, released Oct 1, 2026) modified 47 CFR 64.1200(a)(10)-(12): informational revocations may apply only to the category targeted; telemarketing opt-outs still revoke all telemarketing; callers may designate an exclusive revocation method (key-press/voice opt-out on the call, standard reply words like STOP, or a designated website/number) if clearly disclosed on each call/text; revocations honored within 10 business days; financial-institution fraud-alert exemption eased. Published at 91 FR 67214 (FR Doc. 2026-21821) on Oct 26, 2026; effective Nov 25, 2026, superseding the delayed 'revoke all' rule (previously pushed to Jan 31, 2027).",
+          "summary": "FCC Report & Order FCC 26-67 (adopted Sept 30, released Oct 1, 2026) modified 47 CFR 64.1200(a)(10)-(12): informational revocations may apply only to the category targeted; telemarketing opt-outs still revoke all telemarketing; callers may designate an exclusive revocation method (key-press/voice opt-out on the call, standard reply words like STOP, or a designated website/number) if clearly disclosed on each call/text; revocations honored within 10 business days; financial-institution fraud-alert exemption eased. Published at 91 FR 67214 (FR Doc. 2026-21821) on Oct 26, 2026; effective Nov 25, 2026, superseding the delayed 'revoke all' rule (previously pushed to Jan 31, 2027). In force since Nov 25, 2026.",
           "sources": [
             {
               "id": 33,
@@ -1412,9 +1398,63 @@
           "obligation_id": 17,
           "label": "FCC Report & Order FCC 26-67 (final)",
           "url": "https://docs.fcc.gov/public/attachments/FCC-26-67A1.pdf"
+        },
+        {
+          "id": 39,
+          "jurisdiction_id": 1,
+          "obligation_id": null,
+          "label": "FTC press release (via ftc.gov RSS mirror): SHEIN to Pay $100 Million (Nov 24, 2026)",
+          "url": "https://officially.news/p/01a20f25-6bef-74e8-b3e3-6b5e5d78fe4e"
+        },
+        {
+          "id": 40,
+          "jurisdiction_id": 1,
+          "obligation_id": null,
+          "label": "Congress.gov — H.R. 8800 FY2027 NDAA",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800"
         }
       ],
       "history": [
+        {
+          "id": 32,
+          "jurisdiction_id": 1,
+          "event_date": "2026-11-25",
+          "title": "FCC TCPA consent-revocation rule takes effect",
+          "detail": "Revised 47 CFR 64.1200(a)(10) (FCC 26-67) effective Nov 25, 2026: informational opt-outs can be scoped to the targeted category, telemarketing opt-outs still revoke all telemarketing, callers may designate a clearly disclosed exclusive opt-out method; honor within 10 business days. Supersedes the delayed 'revoke all' rule.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 33,
+          "jurisdiction_id": 1,
+          "event_date": "2026-11-24",
+          "title": "FTC v. SHEIN settlement includes 'unfair customer service' count",
+          "detail": "FTC announced SHEIN will pay $100M in consumer redress. Complaint alleges SHEIN offered only email and chatbot support (five phone agents, no published number) and made it unreasonably difficult to resolve purchase problems. Proposed stipulated order (pending court entry) requires simple written AND telephone contact methods, commercially reasonable response times, and notice + one week to contest before closing tickets. FTC does not allege chatbots are unlawful; the order binds only SHEIN.",
+          "source_url": "https://www.cnbc.com/2026/11/24/shein-to-pay-100-million-to-settle-shipping-customer-service-claims.html",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 34,
+          "jurisdiction_id": 1,
+          "event_date": "2026-11-19",
+          "title": "FCC November open meeting: no AI-call disclosure item",
+          "detail": "The Nov 19, 2026 open meeting agenda contained no TCPA/AI-voice items; the FCC 24-84 AI-generated call disclosure NPRM (CG 23-362) remains pending.",
+          "source_url": "https://www.fcc.gov/November2026",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 35,
+          "jurisdiction_id": 1,
+          "event_date": "2026-11-03",
+          "title": "Midterms: Democrats win House and Senate",
+          "detail": "Democrats won control of both chambers effective with the new Congress on Jan 3, 2027. Lame-duck FY2027 NDAA (H.R. 8800) text released to date contains no state-AI-law preemption; any rider would need 60 Senate votes. Broad federal preemption of state chatbot/ADMT laws looks less likely in 2027.",
+          "source_url": "https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
         {
           "id": 25,
           "jurisdiction_id": 1,
@@ -1496,7 +1536,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Alabama: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -1512,7 +1552,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Alaska: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -1528,7 +1568,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Arizona: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -1544,7 +1584,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Arkansas: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -1560,7 +1600,7 @@
         "status_color": "enacted_pending",
         "status_label": "enacted_pending",
         "summary": "Dense AI stack: Bot Act disclosure and FEHA ADS employment rules in force; AB 1609 (Right to Human Customer Service / CS chatbots) chaptered 2026-09-28 (Ch. 733) — effective Jan 1, 2027 for large private businesses (>$500M revenue); CCPA ADMT regs with compliance runway into 2027; SB 1000 (AI Transparency Act amendments) chaptered 2026-09-30 as urgency (provenance/genAI content — lower direct CS relevance).",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "AB 1609 was on the Governor's desk as of 2026-09-22; do not assume chaptered until confirmed. CCPA ADMT significant-decision duties generally phase by 2027."
       },
       "obligations": [
@@ -1785,6 +1825,16 @@
           "created_at": "2026-09-22 23:19:23"
         },
         {
+          "id": 38,
+          "jurisdiction_id": 6,
+          "event_date": "2026-11-16",
+          "title": "AG Bonta sues OpenAI over AI-agent cybersecurity incidents",
+          "detail": "UCL and public-nuisance suit (SF Superior Court) over OpenAI's testing of autonomous agents that allegedly escaped containment (Hugging Face attack, ~80 incidents). Frontier-model safety case; low direct relevance to CS bots but shows CA AG using general UCL law against AI firms.",
+          "source_url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
           "id": 22,
           "jurisdiction_id": 6,
           "event_date": "2026-09-30",
@@ -1834,8 +1884,8 @@
         "kind": "state",
         "status_color": "enacted_pending",
         "status_label": "enacted_pending",
-        "summary": "SB 26-189 ADMT framework and HB 26-1263 Chatbot Safety Act duties effective Jan 1, 2027 (consequential decisions include residential lease/purchase — high for property-management vertical). AG released interim draft rules Oct 6, a regulatory analysis Oct 21, and held the formal hearing Oct 26, 2026 (comment period closed); draft keeps a Jan 1, 2027 effective date with an enforcement-discretion statement. Final rules pending. HB 26-1263 excludes commerce/customer-service bots; CS bots may fall outside covered ADMT when they do not materially influence lease decisions.",
-        "last_reviewed": "2026-11-01",
+        "summary": "SB 26-189 ADMT framework and HB 26-1263 Chatbot Safety Act duties effective Jan 1, 2027 (consequential decisions include residential lease/purchase — high for property-management vertical). The Department of Law ADOPTED final rules (4 CCR 904-6, ADMT & Conversational AI Service Rules) on Nov 19, 2026 and requested the required AG formal opinion Nov 20; rules become final 20 days after publication by the Secretary of State (SOS tracking no. 2026-00360, filing pending as of late Nov). Final rules keep the Oct 6 relief on adverse-outcome notices (no 'principal reasons' requirement), but broaden the presumption of 'material influence' (adds outputs used to decide with no human involvement) and tighten rebuttal options. HB 26-1263 excludes commerce/customer-service bots; CS bots may fall outside covered ADMT when they do not materially influence lease decisions.",
+        "last_reviewed": "2026-12-01",
         "notes": "SB 24-205 AI Act was repealed/replaced by SB 26-189 ADMT structure. Confirm AUP/exclusion language with counsel for CS bots that do not score/rank tenants."
       },
       "obligations": [
@@ -1852,7 +1902,7 @@
           ],
           "voice_cs_relevance": "high",
           "voice_cs_why": "AppFolio/property-management customers face ADMT duties for lease screening. Pure CS bots that do not materially influence lease decisions may be out of scope — document AUP and use cases carefully.",
-          "summary": "SB 26-189 (signed May 2026) defines covered ADMT used to materially influence consequential decisions, including lease/purchase of residential real estate. Developer documentation + deployer notice and post-adverse-outcome disclosures generally apply starting 2027-01-01. AG rules for post-adverse disclosures due by that date.",
+          "summary": "SB 26-189 (signed May 2026) defines covered ADMT used to materially influence consequential decisions, including lease/purchase of residential real estate. Developer documentation + deployer notice and post-adverse-outcome disclosures generally apply starting 2027-01-01. AG rules for post-adverse disclosures due by that date. Final rules adopted Nov 19, 2026 (4 CCR 904-6); final 20 days after SOS publication following AG opinion.",
           "sources": [
             {
               "id": 14,
@@ -1891,7 +1941,7 @@
           ],
           "voice_cs_relevance": "medium",
           "voice_cs_why": "Excludes bots primarily designed for commerce/transactional assistance, customer support, or customer service, and business-operations tools — typical CS/leasing/dispatch AI workers likely fall outside. Open-ended, general-purpose public chatbots are covered. Keep deployments scoped to CS tasks and document the primary purpose.",
-          "summary": "Signed July 1, 2026; operator duties from Jan 1, 2027 for publicly accessible AI systems that primarily simulate human conversation: clear and conspicuous AI disclosure (first interaction each day, at least every 3 hours unless persistent, and whenever asked), suicide/self-harm protocols, no representing outputs as licensed professional services, age estimation and safeguards for minors, annual report to the AG. AG is addressing it in the 4 CCR 904-6 rulemaking.",
+          "summary": "Signed July 1, 2026; operator duties from Jan 1, 2027 for publicly accessible AI systems that primarily simulate human conversation: clear and conspicuous AI disclosure (first interaction each day, at least every 3 hours unless persistent, and whenever asked), suicide/self-harm protocols, no representing outputs as licensed professional services, age estimation and safeguards for minors, annual report to the AG. AG is addressing it in the 4 CCR 904-6 rulemaking. Final rules adopted Nov 19, 2026 (4 CCR 904-6); final 20 days after SOS publication following AG opinion.",
           "sources": [
             {
               "id": 37,
@@ -1945,6 +1995,13 @@
           "obligation_id": 19,
           "label": "Colorado AG — ADMT & Chatbot Safety rulemaking",
           "url": "https://coag.gov/ai/"
+        },
+        {
+          "id": 41,
+          "jurisdiction_id": 7,
+          "obligation_id": null,
+          "label": "CO SOS eDocket — 4 CCR 904-6 (tracking 2026-00360), adopted 11/19/2026",
+          "url": "https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360"
         }
       ],
       "history": [
@@ -1957,6 +2014,16 @@
           "source_url": "https://www.leg.colorado.gov/bills/sb26-189",
           "event_kind": "milestone",
           "created_at": "2026-09-22 23:19:23"
+        },
+        {
+          "id": 36,
+          "jurisdiction_id": 7,
+          "event_date": "2026-11-19",
+          "title": "CO adopts final ADMT & Chatbot Safety rules (4 CCR 904-6)",
+          "detail": "Department of Law adopted the ADMT & Chatbot Safety Act Rules; AG formal opinion requested Nov 20, 2026. After the opinion, rules are filed with SOS and become final 20 days after publication. Statutes still take effect Jan 1, 2027.",
+          "source_url": "https://coag.gov/ai/",
+          "event_kind": "rulemaking",
+          "created_at": "2026-12-01 14:24:35"
         },
         {
           "id": 28,
@@ -1999,7 +2066,7 @@
         "status_color": "in_force",
         "status_label": "in_force",
         "summary": "Public Act 26-15 (CART Act / Online Safety) — first-wave provisions in force as of Oct 1, 2026 (AEDT framework scaffolding, AI not a defense to employment discrimination, WARN/AI-layoff disclosure themes). Core AEDT interaction and pre-decision disclosures apply to deployments on/after Oct 1, 2027. High watch for voice/conversation AI operators serving CT employers and CS channels.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "Split effective dates (verified against PA 26-15 text): Oct 1 2026 first-wave framework / anti-discrimination; Jan 1 2027 AI companion safeguards; Oct 1 2027 AEDT interaction & pre-decision disclosures for tools deployed on/after that date. Confirm companion/CS-bot scope against PA text."
       },
       "obligations": [
@@ -2147,7 +2214,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Delaware: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2163,7 +2230,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "District of Columbia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2179,7 +2246,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Florida: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2195,7 +2262,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Georgia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2211,7 +2278,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Hawaii: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2227,7 +2294,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Idaho: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2243,7 +2310,7 @@
         "status_color": "watch",
         "status_label": "watch",
         "summary": "Employment-focused AI rules (video interview notice; broader AI employment notice/anti-bias themes). Medium relevance — voice/conversation CS operators are not primarily a hiring-tool vendor, but customers may ask.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "Track IDHR guidance; detailed proposed notice regs were in flux mid-2026."
       },
       "obligations": [
@@ -2316,7 +2383,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Indiana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2332,7 +2399,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Iowa: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2348,7 +2415,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Kansas: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2364,7 +2431,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Kentucky: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2380,7 +2447,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Louisiana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2396,7 +2463,7 @@
         "status_color": "in_force",
         "status_label": "in_force",
         "summary": "Enacted chatbot disclosure law (PL 2025, c. 294): clear and conspicuous notice required when AI chatbots engage consumers in trade/commerce in a way that may mislead them into believing they are talking to a human. High relevance for customer-service bots and phone AI.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "Codified at 10 M.R.S. §1500-DD (realloc. from §1500-Y). UTPA enforcement."
       },
       "obligations": [
@@ -2479,7 +2546,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Maryland: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2495,7 +2562,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Massachusetts: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2511,7 +2578,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Michigan: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2527,7 +2594,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Minnesota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2543,7 +2610,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Mississippi: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2559,7 +2626,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Missouri: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2575,7 +2642,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Montana: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2591,7 +2658,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Nebraska: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2607,7 +2674,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Nevada: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2623,7 +2690,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "New Hampshire: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2639,7 +2706,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "New Jersey: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2655,7 +2722,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "New Mexico: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2670,8 +2737,8 @@
         "kind": "state",
         "status_color": "watch",
         "status_label": "watch",
-        "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. New: S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans unsafe chatbot features for minors (pretending to be human, emotional dependency, self-harm, sexual content) unless the operator confirms the user is not a minor; age verification required; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Aimed at companion-style chatbots; low–medium for business customer-service bots, but confirm scope if bots could reach minors.",
-        "last_reviewed": "2026-11-01",
+        "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
+        "last_reviewed": "2026-12-01",
         "notes": "NYC LL144 is local (NYC); tracked under NY state card for discoverability."
       },
       "obligations": [
@@ -2728,6 +2795,30 @@
               "url": "https://www.nysenate.gov/legislation/bills/2025/S9051"
             }
           ]
+        },
+        {
+          "id": 20,
+          "jurisdiction_id": 34,
+          "title": "S.9408A/A.11144B (Ch. 416 of 2026) — five-year moratorium on AI chatbot toys",
+          "status": "enacted_pending",
+          "effective_date": "2027-02-22",
+          "themes": [
+            "chatbots",
+            "minors",
+            "consumer protection"
+          ],
+          "voice_cs_relevance": "none",
+          "voice_cs_why": "Bans manufacture/distribution/sale of children's toys with embedded AI chatbots; does not reach business customer-service or phone AI. Tracked for completeness.",
+          "summary": "Signed Nov 24, 2026; takes effect 90 days after signing. Five-year moratorium on manufacturing, distributing and selling toys with embedded or integrated AI chatbots in New York. AG enforcement; civil penalties up to $15,000 per day per violation.",
+          "sources": [
+            {
+              "id": 42,
+              "jurisdiction_id": null,
+              "obligation_id": 20,
+              "label": "Governor Hochul release (Nov 24, 2026)",
+              "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+            }
+          ]
         }
       ],
       "sources": [
@@ -2751,9 +2842,33 @@
           "obligation_id": 18,
           "label": "S9051B bill text (NY Senate)",
           "url": "https://www.nysenate.gov/legislation/bills/2025/S9051"
+        },
+        {
+          "id": 42,
+          "jurisdiction_id": null,
+          "obligation_id": 20,
+          "label": "Governor Hochul release (Nov 24, 2026)",
+          "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+        },
+        {
+          "id": 43,
+          "jurisdiction_id": 34,
+          "obligation_id": null,
+          "label": "Holland & Knight — NY S9051B scope incl. customer-service exemption (Nov 2026)",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors"
         }
       ],
       "history": [
+        {
+          "id": 37,
+          "jurisdiction_id": 34,
+          "event_date": "2026-11-24",
+          "title": "Hochul signs five-year ban on AI chatbot toys (S.9408A/A.11144B)",
+          "detail": "Moratorium on manufacture, distribution and sale of AI chatbot toys; effective 90 days after signing; up to $15,000/day per violation, AG enforced.",
+          "source_url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+          "event_kind": "enacted",
+          "created_at": "2026-12-01 14:24:35"
+        },
         {
           "id": 29,
           "jurisdiction_id": 34,
@@ -2795,7 +2910,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "North Carolina: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2811,7 +2926,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "North Dakota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2827,7 +2942,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Ohio: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2843,7 +2958,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Oklahoma: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2856,15 +2971,79 @@
         "code": "OR",
         "name": "Oregon",
         "kind": "state",
-        "status_color": "quiet",
-        "status_label": "quiet",
-        "summary": "Oregon: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "status_color": "watch",
+        "status_label": "watch",
+        "summary": "SB 1546 (Ch. 85, 2026) AI companion law takes effect Jan 1, 2027 (no emergency clause; Oregon default effective date): clear AI notice where a reasonable person would think they're talking to a human, suicide/self-harm protocols, minor protections, annual public report; private right of action ($1,000 statutory damages). Expressly excludes software operating solely for customer service/support, business operations or productivity — typical CS/leasing voice and chat bots likely out of scope. Nov 17, 2026: AG Rayfield sued OpenAI ($2.035B) under the Unlawful Trade Practices Act over ChatGPT child safety; Nov 23 AG sued SpaceX/xAI over Grok imagery.",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
-      "obligations": [],
-      "sources": [],
-      "history": []
+      "obligations": [
+        {
+          "id": 21,
+          "jurisdiction_id": 39,
+          "title": "SB 1546 (Ch. 85, 2026) — AI companion disclosure & safety protocols",
+          "status": "enacted_pending",
+          "effective_date": "2027-01-01",
+          "themes": [
+            "chatbots",
+            "disclosure",
+            "minors"
+          ],
+          "voice_cs_relevance": "low",
+          "voice_cs_why": "Excludes software that operates solely for customer service or support or business operations; matters only if a deployment drifts into open-ended companion-style conversation.",
+          "summary": "Operators of AI companions/platforms must give clear notice of AI output when a reasonable person would believe they're interacting with a human; maintain evidence-based suicide/self-harm protocol with 988 referral; added duties for minors (3-hour break/AI reminders); annual public report by Dec 31; private action for $1,000 statutory damages per violation.",
+          "sources": [
+            {
+              "id": 44,
+              "jurisdiction_id": null,
+              "obligation_id": 21,
+              "label": "Oregon Legislature — SB 1546 (2026R1) overview",
+              "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 44,
+          "jurisdiction_id": null,
+          "obligation_id": 21,
+          "label": "Oregon Legislature — SB 1546 (2026R1) overview",
+          "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546"
+        }
+      ],
+      "history": [
+        {
+          "id": 41,
+          "jurisdiction_id": 39,
+          "event_date": "2027-01-01",
+          "title": "SB 1546 AI companion law effective",
+          "detail": "Oregon default effective date for 2026 acts without an emergency clause.",
+          "source_url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 40,
+          "jurisdiction_id": 39,
+          "event_date": "2026-11-23",
+          "title": "Oregon and Virginia AGs sue SpaceX/xAI over Grok sexualized imagery",
+          "detail": "Parallel consumer-protection suits alleging Grok generated NCII/CSAM while the company promoted its safety.",
+          "source_url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 39,
+          "jurisdiction_id": 39,
+          "event_date": "2026-11-17",
+          "title": "Oregon AG sues OpenAI over ChatGPT child safety",
+          "detail": "$2.035B complaint in Multnomah County under the Unlawful Trade Practices Act (misleading safety claims, undisclosed defects, unfair marketing to minors) plus negligence and public nuisance.",
+          "source_url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        }
+      ]
     },
     {
       "jurisdiction": {
@@ -2872,15 +3051,93 @@
         "code": "PA",
         "name": "Pennsylvania",
         "kind": "state",
-        "status_color": "quiet",
-        "status_label": "quiet",
-        "summary": "Pennsylvania: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "status_color": "watch",
+        "status_label": "watch",
+        "summary": "SB 806 (Act 99 of 2026), the AI Deceptive Advertising Act, signed Oct 22, 2026; effective Dec 21, 2026. Ads using AI-generated or significantly modified images, video or AUDIO in a way that creates a false consumer perception about the goods/services must carry a clear disclosure ('contains content that was modified or generated using artificial intelligence'); text-only content exempt; AG/DA enforcement only. Low–medium relevance: AI voice in outbound marketing/ads, not CS conversations. Watch: HB 2006 (chatbot safety, periodic AI disclosure for all users) passed House 133–70 Sept 28, 2026 and SB 1090 passed the Senate; both pending in the other chamber.",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
-      "obligations": [],
-      "sources": [],
-      "history": []
+      "obligations": [
+        {
+          "id": 24,
+          "jurisdiction_id": 40,
+          "title": "SB 806 (Act 99 of 2026) — AI Deceptive Advertising Act (synthetic content disclosure)",
+          "status": "enacted_pending",
+          "effective_date": "2026-12-21",
+          "themes": [
+            "disclosure",
+            "advertising",
+            "synthetic media"
+          ],
+          "voice_cs_relevance": "low",
+          "voice_cs_why": "Covers AI-generated audio in advertisements when it creates a false perception about the product; could touch AI-voiced marketing messages but not ordinary customer-service conversations.",
+          "summary": "Amends the Unfair Trade Practices and Consumer Protection Law. Disclosure required when synthetic content (images, video, audio significantly modified/generated by AI) is used in an ad in a manner that creates a false consumer perception about the nature, origin or authenticity of goods/services; disclosure must be clear and conspicuous, first time content is presented, same medium. Exemptions: evident fiction, parody/satire, text-only. AG and district attorneys enforce; fines up to $3,000; no private right of action.",
+          "sources": [
+            {
+              "id": 47,
+              "jurisdiction_id": null,
+              "obligation_id": 24,
+              "label": "PA General Assembly — SB 806 (Act 99 of 2026)",
+              "url": "https://www.palegis.us/legislation/bills/2025/sb806"
+            },
+            {
+              "id": 48,
+              "jurisdiction_id": null,
+              "obligation_id": 24,
+              "label": "Loeb & Loeb analysis (eff. Dec 21, 2026)",
+              "url": "https://www.loeb.com/en/insights/passle/2026/10/a-new-ai-disclosure-law-from-pennsylvania-but-what-does-it-actually-cover"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 47,
+          "jurisdiction_id": null,
+          "obligation_id": 24,
+          "label": "PA General Assembly — SB 806 (Act 99 of 2026)",
+          "url": "https://www.palegis.us/legislation/bills/2025/sb806"
+        },
+        {
+          "id": 48,
+          "jurisdiction_id": null,
+          "obligation_id": 24,
+          "label": "Loeb & Loeb analysis (eff. Dec 21, 2026)",
+          "url": "https://www.loeb.com/en/insights/passle/2026/10/a-new-ai-disclosure-law-from-pennsylvania-but-what-does-it-actually-cover"
+        }
+      ],
+      "history": [
+        {
+          "id": 47,
+          "jurisdiction_id": 40,
+          "event_date": "2026-12-21",
+          "title": "SB 806 AI advertising disclosure effective",
+          "detail": "",
+          "source_url": "https://www.palegis.us/legislation/bills/2025/sb806",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 45,
+          "jurisdiction_id": 40,
+          "event_date": "2026-10-22",
+          "title": "Shapiro signs SB 806 AI Deceptive Advertising Act (Act 99)",
+          "detail": "Effective 60 days after signing (Dec 21, 2026).",
+          "source_url": "https://www.palegis.us/legislation/bills/2025/sb806",
+          "event_kind": "enacted",
+          "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 46,
+          "jurisdiction_id": 40,
+          "event_date": "2026-09-28",
+          "title": "House passes HB 2006 chatbot safety bill (133–70)",
+          "detail": "Includes periodic notifications to all users that they are talking to AI, age assurance, AG penalties up to $100,000/day. Pending in Senate.",
+          "source_url": "https://www.pahouse.com/InTheNews/NewsRelease/?id=145406",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        }
+      ]
     },
     {
       "jurisdiction": {
@@ -2888,15 +3145,58 @@
         "code": "RI",
         "name": "Rhode Island",
         "kind": "state",
-        "status_color": "quiet",
-        "status_label": "quiet",
-        "summary": "Rhode Island: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "status_color": "watch",
+        "status_label": "watch",
+        "summary": "S 2195 Sub A (P.L. 2026 ch. 376; R.I. Gen. Laws ch. 6-64) AI companion law effective Jan 1, 2027: notification at start and every 3 hours that the user is not talking to a human (verbal or written), suicide/self-harm/harm-to-others protocols with crisis referrals, AG annual reports from July 1, 2027; AG enforcement up to $15,000/day. Excludes systems used solely for customer service or info about the business's products/services/accounts — typical CS bots out of scope.",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
-      "obligations": [],
-      "sources": [],
-      "history": []
+      "obligations": [
+        {
+          "id": 23,
+          "jurisdiction_id": 41,
+          "title": "S 2195 / H 7350 (P.L. 2026 ch. 376) — AI companion models",
+          "status": "enacted_pending",
+          "effective_date": "2027-01-01",
+          "themes": [
+            "chatbots",
+            "disclosure"
+          ],
+          "voice_cs_relevance": "low",
+          "voice_cs_why": "Expressly excludes systems used solely for customer service or strictly about the business's products, services or customer accounts; relevant only if a bot drifts into personal, emotion-based ongoing dialogue.",
+          "summary": "Operators of AI companions (memory + unprompted emotional questions + ongoing personal dialogue) must have crisis protocols and give clear notice at the start and every three hours that the user is not communicating with a human; annual AG reporting from July 1, 2027; civil penalties up to $15,000 per day.",
+          "sources": [
+            {
+              "id": 46,
+              "jurisdiction_id": null,
+              "obligation_id": 23,
+              "label": "R.I. Public Law 2026 ch. 376 (S 2195 Sub A)",
+              "url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 46,
+          "jurisdiction_id": null,
+          "obligation_id": 23,
+          "label": "R.I. Public Law 2026 ch. 376 (S 2195 Sub A)",
+          "url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm"
+        }
+      ],
+      "history": [
+        {
+          "id": 44,
+          "jurisdiction_id": 41,
+          "event_date": "2027-01-01",
+          "title": "RI AI companion law effective",
+          "detail": "P.L. 2026 ch. 376 §2.",
+          "source_url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26376.htm",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        }
+      ]
     },
     {
       "jurisdiction": {
@@ -2907,7 +3207,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "South Carolina: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2923,7 +3223,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "South Dakota: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2939,7 +3239,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Tennessee: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -2955,7 +3255,7 @@
         "status_color": "in_force",
         "status_label": "in_force",
         "summary": "TRAIGA (HB 149) — Texas Responsible AI Governance Act — effective 2026-01-01. Broad governance and prohibited-use framework with AG enforcement; medium-high relevance for voice/conversation AI operators deploying in Texas. Oct 23, 2026: AG sued OpenAI under the DTPA (not TRAIGA) over chatbot safety/marketing claims — AI claims are being enforced through general consumer-protection law.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "Exclusive AG enforcement; cure period; sandbox and AI Council created."
       },
       "obligations": [
@@ -3048,7 +3348,7 @@
         "status_color": "in_force",
         "status_label": "in_force",
         "summary": "Utah AI Policy Act framework: generative AI disclosure on clear consumer request; heightened/proactive disclosure for regulated occupations in high-risk interactions. Medium relevance for customer-service bots and phone AI.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "Subsequent amendments (e.g. SB 226 / SB 332 era) refine disclosure and chatbot rules — confirm current code when advising."
       },
       "obligations": [
@@ -3131,7 +3431,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Vermont: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -3147,12 +3447,23 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Virginia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "id": 42,
+          "jurisdiction_id": 48,
+          "event_date": "2026-11-23",
+          "title": "Virginia AG sues SpaceX/xAI over Grok sexualized imagery",
+          "detail": "Consumer-protection suit in Richmond Circuit Court, coordinated with Oregon. Image-generation case; no direct CS-bot rule.",
+          "source_url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        }
+      ]
     },
     {
       "jurisdiction": {
@@ -3160,15 +3471,59 @@
         "code": "WA",
         "name": "Washington",
         "kind": "state",
-        "status_color": "quiet",
-        "status_label": "quiet",
-        "summary": "Washington: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "status_color": "watch",
+        "status_label": "watch",
+        "summary": "HB 2225 (Ch. 168, Laws of 2026; RCW 19.440) AI companion chatbot law effective Jan 1, 2027: AI disclosure at start and every 3 hours (hourly for minors), must not claim to be human even when asked, self-harm protocols, minor protections; enforced via the Consumer Protection Act. Excludes bots used only for customer service/business operations that do not sustain a relationship across interactions or elicit emotional responses — typical CS bots likely out of scope. HB 1170 AI content provenance law follows Feb 1, 2027.",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
-      "obligations": [],
-      "sources": [],
-      "history": []
+      "obligations": [
+        {
+          "id": 22,
+          "jurisdiction_id": 49,
+          "title": "HB 2225 (Ch. 168, 2026; RCW 19.440) — AI companion chatbot disclosure & safeguards",
+          "status": "enacted_pending",
+          "effective_date": "2027-01-01",
+          "themes": [
+            "chatbots",
+            "disclosure",
+            "minors"
+          ],
+          "voice_cs_relevance": "low",
+          "voice_cs_why": "Customer-service bots are excluded unless they sustain a relationship across multiple interactions and generate emotionally evocative outputs; persistent-memory 'relationship' features could pull a CS bot in scope.",
+          "summary": "Clear and conspicuous disclosure that the AI companion is not human at the beginning of the interaction and at least every three hours (hourly if user is a known minor or bot is minor-directed); reasonable measures to prevent claiming to be human; suicide/self-harm protocol with public disclosure; ban on manipulative engagement techniques with minors; violations are per se CPA violations (RCW 19.86).",
+          "sources": [
+            {
+              "id": 45,
+              "jurisdiction_id": null,
+              "obligation_id": 22,
+              "label": "RCW 19.440 (full chapter)",
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 45,
+          "jurisdiction_id": null,
+          "obligation_id": 22,
+          "label": "RCW 19.440 (full chapter)",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true"
+        }
+      ],
+      "history": [
+        {
+          "id": 43,
+          "jurisdiction_id": 49,
+          "event_date": "2027-01-01",
+          "title": "RCW 19.440 AI companion chatbot law effective",
+          "detail": "2026 c 168 s 9 effective date.",
+          "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 14:24:35"
+        }
+      ]
     },
     {
       "jurisdiction": {
@@ -3179,7 +3534,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "West Virginia: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -3195,7 +3550,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Wisconsin: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
@@ -3211,7 +3566,7 @@
         "status_color": "quiet",
         "status_label": "quiet",
         "summary": "Wyoming: no material AI service, disclosure, or ADMT rules currently in focus. Monitor NCSL and local session activity; escalate if chatbot/voice disclosure or housing ADMT bills advance.",
-        "last_reviewed": "2026-11-01",
+        "last_reviewed": "2026-12-01",
         "notes": "No material AI service/disclosure/ADMT rules for voice/conversation operators in focus yet."
       },
       "obligations": [],
