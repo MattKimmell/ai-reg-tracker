@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-01T14:24:55Z",
+  "exported_at": "2026-12-01T15:24:35Z",
   "last_global_refresh": "2026-12-01",
   "jurisdiction_count": 52,
   "stats": {
@@ -59,7 +59,7 @@
     },
     {
       "month": "2026-11",
-      "count": 11
+      "count": 13
     },
     {
       "month": "2026-12",
@@ -996,7 +996,7 @@
       "kind": "state",
       "status_color": "watch",
       "status_label": "watch",
-      "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
+      "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Nov 20, 2026: Hochul vetoed A.3411-B/S.934-A (Veto Memo 10), which would have required every generative-AI system to display an 'outputs may be inaccurate' notice; sponsor plans a 2027 compromise. Nov 17, 2026: AG James created the AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit to enforce the RAISE Act (eff. Jan 1, 2027), the minors chatbot law and other AI-safety laws. Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
       "last_reviewed": "2026-12-01",
       "notes": "NYC LL144 is local (NYC); tracked under NY state card for discoverability."
     },
@@ -2737,7 +2737,7 @@
         "kind": "state",
         "status_color": "watch",
         "status_label": "watch",
-        "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
+        "summary": "NYC Local Law 144 (AEDT hiring bias audits) in force. Statewide AI companion safeguards in force since Nov 2025. S.9051B/A.10379C (Ch. 368) signed Oct 28, 2026 — bans 'unsafe AI companion features' for minors (presenting as human, emotional appeals/sycophancy, self-harm, sexual content, etc.) with age-assurance duties; effective Jan 1, 2027; AG penalties up to $25,000 per violation. Exempts systems made available solely for customer service (must be unable to respond outside that purpose), efficiency/technical assistance, or internal use. New Nov 24, 2026: S.9408A/A.11144B (Ch. 416) five-year moratorium on AI chatbot toys, effective 90 days after signing (~Feb 22, 2027). Nov 20, 2026: Hochul vetoed A.3411-B/S.934-A (Veto Memo 10), which would have required every generative-AI system to display an 'outputs may be inaccurate' notice; sponsor plans a 2027 compromise. Nov 17, 2026: AG James created the AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit to enforce the RAISE Act (eff. Jan 1, 2027), the minors chatbot law and other AI-safety laws. Low–medium relevance for business customer-service bots; keep CS bots scoped to CS topics.",
         "last_reviewed": "2026-12-01",
         "notes": "NYC LL144 is local (NYC); tracked under NY state card for discoverability."
       },
@@ -2856,6 +2856,20 @@
           "obligation_id": null,
           "label": "Holland & Knight — NY S9051B scope incl. customer-service exemption (Nov 2026)",
           "url": "https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors"
+        },
+        {
+          "id": 49,
+          "jurisdiction_id": 34,
+          "obligation_id": null,
+          "label": "NY Senate — A.3411-B (vetoed Nov 20, 2026, Memo 10)",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A3411/amendment/B"
+        },
+        {
+          "id": 50,
+          "jurisdiction_id": 34,
+          "obligation_id": null,
+          "label": "NY AG — ASSET Unit announcement (Nov 17, 2026)",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and"
         }
       ],
       "history": [
@@ -2868,6 +2882,26 @@
           "source_url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
           "event_kind": "enacted",
           "created_at": "2026-12-01 14:24:35"
+        },
+        {
+          "id": 48,
+          "jurisdiction_id": 34,
+          "event_date": "2026-11-20",
+          "title": "Hochul vetoes generative-AI inaccuracy-notice bill (A.3411-B/S.934-A)",
+          "detail": "Veto Memo 10. The bill would have required owners/operators of generative AI systems to clearly and conspicuously display a notice that outputs may be inaccurate (penalties up to $1,000 per violation). Governor cited a one-size-fits-all approach and constitutional concerns; sponsor expects to revisit in 2027.",
+          "source_url": "https://www.nysenate.gov/legislation/bills/2025/A3411/amendment/B",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 15:24:35"
+        },
+        {
+          "id": 49,
+          "jurisdiction_id": 34,
+          "event_date": "2026-11-17",
+          "title": "NY AG creates AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit",
+          "detail": "New unit in the Economic Justice Division will enforce the RAISE Act and other AI-safety laws (incl. minors chatbot and AI companion rules) and support unfair/deceptive-practice investigations.",
+          "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+          "event_kind": "milestone",
+          "created_at": "2026-12-01 15:24:35"
         },
         {
           "id": 29,
